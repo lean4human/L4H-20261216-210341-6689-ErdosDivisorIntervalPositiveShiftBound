@@ -9,5 +9,33 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261216-210341-6689-ErdosDivisorIntervalPositiveShiftBound",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "bc572a75b92c0866187b5e921154d5300bc1ca67b25b340f2da0066edfcc08a4",
+      "source": {
+        "revision": "ad1b8e79b3383e09f6f35abfc8bdaa1870d62c9a",
+        "path": "README.md",
+        "sha256": "dda58292445def87e6aa15bcf4aaa89c74a89b1be06f3334766a34fd02c1286c",
+        "authors": [
+          "Paul Erdős"
+        ],
+        "locator": "Printed p. 78 (PDF p. 7), paragraph beginning “Some time ago the following question” up to the question mark before “More generally.”",
+        "prior_credit": "Paul Erdős posed the positive-shift question in the cited 1979 paper. Gérald Tenenbaum discussed a related endpoint convention and reformulated the gap question in terms of the counting-function remainder. Kevin Ford established related divisor-density and short-interval counting estimates."
+      },
+      "reading": {
+        "en": {
+          "statement": "Is there an absolute real constant $\\alpha$ such that for each integer $k\\ge 2$ there is a threshold $n_0(k)$ with the following property? For every integer $n>n_0(k)$ and every integer $m$ with $n<m<n^k$, there exist integers $t$ and $d$ such that\n\n$$0<t<(\\log n)^\\alpha,\\qquad n<d<2n,\\qquad d\\mid(m+t).$$\n\nThe shifted integer $m+t$ may reach or exceed $n^k$.",
+          "title": "Erdős Problem 693 on Positive Shifts to Integers with a Divisor in a Prescribed Interval",
+          "value": "The proposition asks for a uniform bound on how far each starting integer must move forward to acquire a divisor in the open interval. It makes the exponent common to all range powers and allows the threshold to vary with the range power."
+        },
+        "zh": {
+          "statement": "是否存在一个绝对实常数 $\\alpha$，使得对每个整数 $k\\ge 2$，都存在一个阈值 $n_0(k)$，具有下列性质？对每个整数 $n>n_0(k)$ 和每个满足 $n<m<n^k$ 的整数 $m$，都存在整数 $t$ 和 $d$，使得\n\n$$0<t<(\\log n)^\\alpha,\\qquad n<d<2n,\\qquad d\\mid(m+t).$$\n\n平移后的整数 $m+t$ 可以等于或超过 $n^k$。",
+          "title": "埃尔德什第 693 题的因子区间正平移界",
+          "value": "该命题询问，从任一起点加上多大的正整数，就能使所得整数在指定开区间内有因子。它要求所有范围幂次共用同一个指数，并允许阈值随范围幂次变化。"
+        }
+      }
+    }
+  }
 }
